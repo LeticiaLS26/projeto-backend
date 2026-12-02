@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>
+            XYZ Bookstore Page
+        </title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <h1>XYZ Boockstore</h1>
+        <p>Browse our collection of amazing books!</p>
+        <div class="card-container">
+            <div class="card destaque" id="it-a-coisa">
+                <h2>It: A Coisa</h2>
+                <p>Na cidade de Derry, um grupo de crianças enfrenta uma entidade maligna que assume a forma de um palhaço chamado Pennywise.</p>
+                <button class="btn">Buy Now</button>
+            </div>
+            <div class="card" id="dracula">
+                <h2>Drácula</h2>
+                <p>O jovem advogado Jonathan Harker viaja até a Transilvânia e descobre os segredos sombrios do conde vampiro Drácula.</p>
+                <button class="btn">Buy Now</button>
+            </div>
+        </div>
+        <p>Review your selections and continue to checkout.</p>
+        <div class="btn-container">
+            <button id="view-cart-btn" class="btn">View Cart</button>
+            <button id="checkout-btn" class="btn btn-primary">Checkout</button>
+        </div>
+
+        <div id="mensagem-status" style="margin-top: 16px; font-weight: bold;"></div>
+        <div id="carrinho-view" style="margin-top: 16px;"></div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
